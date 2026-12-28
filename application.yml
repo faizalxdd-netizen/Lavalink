@@ -24,7 +24,7 @@ lavalink:
     frameBufferDurationMs: 5000
     opusEncodingQuality: 10
     resamplingQuality: MEDIUM
-    trackStuckThresholdMs: 10000
+    trackStuckThresholdMs: 30000   # yt-dlp butuh beberapa detik untuk mengambil audio YouTube
     useSeekGhosting: true
     playerUpdateInterval: 5
     soundcloudSearchEnabled: true
