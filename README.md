@@ -31,6 +31,12 @@ Variabel lain (opsional, di service Lavalink):
 - `YTDLP_REMOTE_EJS` = `1` hanya jika muncul error soal "challenge solver".
 - `YT_COOKIES_B64` = alternatif `YT_COOKIES`, isinya cookie dalam base64.
 
+## Soal SoundCloud (cadangan, MATI secara default)
+Spotify dan Apple Music **tidak bisa diputar langsung oleh bot mana pun** (audionya terkunci). Bot hanya membaca judul dan artis dari
+link-nya, lalu mencari audionya di **YouTube**. Jadi sumber audio utama adalah YouTube. SoundCloud hanya cadangan opsional:
+isi `CADANGAN_SOUNDCLOUD` = `true` di service **bot** (Joji/Bad Bunny) kalau mau mengaktifkannya. Bot hanya memakainya untuk versi yang
+cocok (durasi mirip, bukan remix/cover orang lain).
+
 ## Catatan SoundCloud
 Saat ini SoundCloud **rusak di Lavalink standar** (error "Did not detect any supported formats"). SoundCloud mengubah format
 audionya dan Lavalink bawaan belum bisa membacanya, jadi cadangan SoundCloud belum bisa diandalkan. Ini masalah umum,
